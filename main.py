@@ -1,18 +1,19 @@
 """ETH Tomorrow price call entry.
 
 Writes one deterministic ETH call for the next trading day to
-/output/entry.txt: one direction, one checkable catalyst, and one
-exact invalidation price derived from the live session structure
-(session high $1,467.20, session low $1,407.00, spot ~$1,430).
+/output/entry.txt: one explicit direction, one checkable catalyst
+(the November CPI print on Dec 10), and one exact invalidation
+price derived from the live session structure (Dec 8 high
+$1,467.20, Dec 9 low $1,402.65, spot ~$1,435).
 """
 
 import os
 
 ENTRY = (
-    "ETH closes Dec 10 at $1,380.00 (now $1,430.17): the Dec 9 "
-    "19:00 UTC FOMC's priced 0.25% hike lands with dots showing "
-    "two 2027 hikes, breaking the $1,407.00 low. Wrong on a "
-    "1-hour Coinbase close above $1,467.20, the Dec 8 high."
+    "Short ETH tomorrow: it closes Dec 10 at $1,365.00 after "
+    "November CPI prints 3.8% YoY at 13:30 UTC, above the 3.7% "
+    "consensus, breaking the $1,402.65 low. Wrong on any "
+    "Coinbase trade above $1,467.20, the Dec 8 high."
 )
 
 
