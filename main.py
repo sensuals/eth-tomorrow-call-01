@@ -5,6 +5,12 @@ Writes one deterministic ETH call for the next trading day to
 (the November CPI print on Dec 10), and one exact invalidation
 price derived from the live session structure (Dec 8 high
 $1,467.20, Dec 9 low $1,402.65, spot ~$1,435).
+
+Revision note: the first version called the Dec 9 FOMC dots; the
+round-1 board showed sharper calls keying on the Dec 10 CPI print
+itself, so this version commits to that single dated catalyst with
+its consensus comparison and a trade-through invalidation on a
+named venue.
 """
 
 import os
