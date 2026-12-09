@@ -9,9 +9,10 @@ exact invalidation price derived from the live session structure
 import os
 
 ENTRY = (
-    "ETH falls tomorrow through $1,407.00 to $1,380.00 as the "
-    "Dec 9 19:00 UTC FOMC lifts its target range to 4.00-4.25%. "
-    "Wrong on any trade above $1,467.20."
+    "ETH closes Dec 10 at $1,380.00 (now $1,430.17): the Dec 9 "
+    "19:00 UTC FOMC's priced 0.25% hike lands with dots showing "
+    "two 2027 hikes, breaking the $1,407.00 low. Wrong on a "
+    "1-hour Coinbase close above $1,467.20, the Dec 8 high."
 )
 
 
